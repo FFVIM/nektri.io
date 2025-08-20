@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEKTRI - ช่วยเหลือ & ตามตัวคนร้าย</title>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;500;700&display=swap" rel="stylesheet">
+  <style>
+    * {margin:0; padding:0; box-sizing:border-box;}
+    body {
+      font-family: 'Kanit', sans-serif;
+      background: radial-gradient(circle at top, #0f172a, #000);
+      color: #e2e8f0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      padding: 20px;
+      text-align: center;
+      background: rgba(15,23,42,0.8);
+      box-shadow: 0 0 15px rgba(0,255,255,0.4);
+    }
+    header h1 {
+      font-size: 2.2rem;
+      color: cyan;
+      text-shadow: 0 0 15px cyan;
+      animation: glow 2s infinite alternate;
+    }
+    @keyframes glow {
+      from {text-shadow: 0 0 10px cyan;}
+      to {text-shadow: 0 0 30px cyan;}
+    }
+    nav {
+      margin-top: 10px;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+    nav a:hover {
+      color: cyan;
+      text-shadow: 0 0 8px cyan;
+    }
+    .hero {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 40px;
+      background: url('https://images.unsplash.com/photo-1526378722484-bd91ca387e72?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80') no-repeat center/cover;
+      position: relative;
+    }
+    .hero::before {
+      content:"";
+      position: absolute;
+      inset:0;
+      background: rgba(0,0,0,0.6);
+    }
+    .hero-content {
+      position: relative;
+      max-width: 700px;
+      color: #fff;
+      z-index: 1;
+    }
+    .hero-content h2 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      text-shadow: 0 0 15px cyan;
+    }
+    .btn {
+      padding: 12px 25px;
+      background: cyan;
+      color: #000;
+      border: none;
+      border-radius: 8px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+      margin-top: 20px;
+      display: inline-block;
+    }
+    .btn:hover {
+      background: #00e0e0;
+      box-shadow: 0 0 15px cyan;
+    }
+    section {
+      padding: 60px 20px;
+      text-align: center;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+      gap: 20px;
+      margin-top: 30px;
+    }
+    .card {
+      background: rgba(15,23,42,0.8);
+      border-radius: 12px;
+      padding: 25px;
+      box-shadow: 0 0 15px rgba(0,255,255,0.2);
+      transition: 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 0 20px cyan;
+    }
+    .promise {
+      background: linear-gradient(90deg, rgba(0,255,255,0.1), rgba(0,255,255,0.2));
+      text-align: center;
+      padding: 25px;
+      font-size: 1.3rem;
+      font-weight: bold;
+      color: cyan;
+      text-shadow: 0 0 10px cyan;
+      animation: blink 2s infinite alternate;
+    }
+    @keyframes blink {
+      from {opacity: 0.8;}
+      to {opacity: 1;}
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #0f172a;
+      color: #94a3b8;
+      font-size: 0.9rem;
+    }
+    footer a {
+      color: cyan;
+      text-decoration: none;
+      margin-left: 5px;
+    }
+    footer a:hover {
+      text-shadow: 0 0 8px cyan;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>แก๊ง NEKTRI</h1>
+    <nav>
+      <a href="#mission">ภารกิจ</a>
+      <a href="#help">ช่วยเหลือ</a>
+      <a href="#report">แจ้งเบาะแส</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h2>ปกป้องคนดี • ตามล่าคนร้าย • สร้างสังคมปลอดภัย</h2>
+      <p>NEKTRI คือเครือข่ายช่วยเหลือผู้คนและตามตัวคนร้าย เพื่อโลกออนไลน์ที่ปลอดภัย</p>
+      <a href="https://discord.gg/t4eR4kjggX" target="_blank" class="btn">เข้าร่วม Discord</a>
+    </div>
+  </section>
+
+  
+  <div class="promise">
+    หากโดนแกล้ง เราจะช่วยคุณเอง
+  </div>
+
+  <section id="mission">
+    <h2>ภารกิจของเรา</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>ช่วยเหลือผู้คน</h3>
+        <p>เราพร้อมสนับสนุนและช่วยเหลือผู้ที่เดือดร้อนจากภัยออนไลน์</p>
+      </div>
+      <div class="card">
+        <h3>ตามตัวคนร้าย</h3>
+        <p>แก๊ง NEKTRI ใช้เทคโนโลยีในการสืบหาตัวคนร้ายเพื่อหยุดอาชญากรรมไซเบอร์</p>
+      </div>
+      <div class="card">
+        <h3>สร้างความปลอดภัย</h3>
+        <p>เป้าหมายของเราคือการสร้างโลกที่ผู้คนใช้อินเทอร์เน็ตได้อย่างมั่นใจ</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="help">
+    <h2>ขอความช่วยเหลือ</h2>
+    <p>หากคุณกำลังตกเป็นเหยื่อ สามารถติดต่อทีม NEKTRI ได้</p>
+    <a href="https://discord.gg/xxxxxx" target="_blank" class="btn">ติดต่อผ่าน Discord</a>
+  </section>
+
+  <section id="report">
+    <h2>แจ้งเบาะแสคนร้าย</h2>
+    <p>ร่วมเป็นส่วนหนึ่งในการสร้างสังคมที่ปลอดภัย</p>
+    <a href="https://discord.gg/t4eR4kjggX" target="_blank" class="btn">แจ้งเบาะแสใน Discord</a>
+  </section>
+
+  <footer>
+    © 2025 NEKTRI | ปกป้องสังคม • หยุดภัยออนไลน์ |
+    <a href="https://discord.gg/t4eR4kjggX" target="_blank">เข้าร่วม Discord</a>
+  </footer>
+</body>
+</html>
